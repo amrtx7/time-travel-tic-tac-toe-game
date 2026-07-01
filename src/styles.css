@@ -1,10 +1,19 @@
-.square{
-    padding:5px;
-    border:0.5px solid black;
+.square {
+    background: #fff;
+    border: 1px solid #999;
+    float: left;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 34px;
+    height: 34px;
+    margin-right: -1px;
+    margin-top: -1px;
+    padding: 0;
     text-align: center;
-    font-weight: 800;
-    font-size: 16px;
-    height: 30px;
-    width: 30px;
-    background-color: white;
+    width: 34px;
+}
+.board-row{
+    clear:both;
+    content:'';
+    display: table;
 }
