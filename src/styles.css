@@ -1,0 +1,10 @@
+.square{
+    padding:5px;
+    border:0.5px solid black;
+    text-align: center;
+    font-weight: 800;
+    font-size: 16px;
+    height: 30px;
+    width: 30px;
+    background-color: white;
+}
